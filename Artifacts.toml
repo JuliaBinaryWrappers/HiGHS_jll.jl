@@ -1,164 +1,164 @@
 [[HiGHS]]
 arch = "aarch64"
-git-tree-sha1 = "7e0730a870eccb250886ef966a6439dadfdb187e"
+git-tree-sha1 = "491b8d5181491553794bc86a57b329109fa300c6"
 os = "macos"
 
     [[HiGHS.download]]
-    sha256 = "3ade8c40b789c43bcd514c57ca2dc4fed9226483048553f239452b715064b50f"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "01bd05f4e912cd8a09c5aed4072e93630b2c23271bb1122fa8d3085355be0f6e"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.aarch64-apple-darwin.tar.gz"
 [[HiGHS]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9aef432730892cd75c0f82429402d40b8fae395e"
+git-tree-sha1 = "eb6b0d107f4d8d12bf2d58fd6065565870ee62d5"
 libc = "glibc"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "a0c44c38534ce6a59f2826aefe3bf04da61915927ffb1fe254d9283986a2b29c"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "e6e052291273cfc14644973d86cc6af9b8958ddc4769bce2d1bcb02acfd630c3"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.aarch64-linux-gnu-cxx11.tar.gz"
 [[HiGHS]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3ad029970c83adcecf45edee37834124f822017e"
+git-tree-sha1 = "32e2ad64205ce1f26c1211c8179fe17f74483e14"
 libc = "musl"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "c3e6fdba0f87eb3a1c1979befb75922b66a9632cacc4162dc168be413f124cfe"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "8c414dc1f077070a851351bb28de555732170fd16152711f63d2027ffa413a89"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.aarch64-linux-musl-cxx11.tar.gz"
 [[HiGHS]]
 arch = "aarch64"
-git-tree-sha1 = "b1a23be93d181e07121fcc6181f2b553a2786cdd"
+git-tree-sha1 = "28729ae5970b19a015f7a1f3065d8ad59e2f5c48"
 os = "freebsd"
 
     [[HiGHS.download]]
-    sha256 = "f4f1bef48069e423b388f5605f28ec89d90e00c62378e3bfc26927399d7b4654"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "07d037b8aa0d59f3c6f6937a01a96ad4dfc53d6572c57635dccd06fe9a307c01"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.aarch64-unknown-freebsd.tar.gz"
 [[HiGHS]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a9db83ba264df8f77ee5aaa25bcfe8c5d0491f66"
+git-tree-sha1 = "0683ee84f6bf26785cdf90d2d0d3deb4442f5adc"
 libc = "glibc"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "7da7bf3c71e17c757b9588b802fd5c687c7ba316d1f25aebe328735225bc5a62"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "eb85db1d39efb01f96d4fb3401191815b0a91a4aa8a693d61176a858d2f329cb"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[HiGHS]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f1aa7dbd83648f81bd4ed1058930754f057ca418"
+git-tree-sha1 = "95b5000a2ba0cdb65fbc10702a4a054b55c442d3"
 libc = "musl"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "c3fb0f8ecf185b82dccc614458a9909f57e21349a5d0ebbea58f0b44a22593ed"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "8167c9fa2179406344a4c496e9d2fadfaad51e02360ad8f27683daa0503c7e67"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[HiGHS]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5fc00f4598de62053f49f6da39074d4d1f99d249"
+git-tree-sha1 = "c40464def27a114e5e1c7b0c496ddd1cf90cba1f"
 libc = "glibc"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "7ce5d28500a0ba970ceea2b2c35ce80aa7f6f8e572e92bcee2f41950271754a8"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "84a92a1e1e95dd7edc9ccb9b27a6d1ff2d7c9144234edf52d16c91087e86ee67"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[HiGHS]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a8712bf8b464c6e9c6410b63911b7bebad1f44c5"
+git-tree-sha1 = "eb105f97712cee0ea82beb6cb6dbcb44f9638a97"
 libc = "musl"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "cba1221458afdbbc8db243d5804dcf858db7163bf4e48950a19070c170bba747"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "8d6e0ebe65852e5283dfb7a23f703fa7032436600afe32faa850e0d7a987a387"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[HiGHS]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d2c17482283a044f8a8a033284f5ed907015c766"
+git-tree-sha1 = "8a7583cf48a032c062c4d20bc51601c9fa0e8e26"
 libc = "glibc"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "ac932394eea42d26e5ad4f1d42c0321699625a150ea2ebf3779b1a094855517c"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "5a934bd272ffdfb1d08ed511fa8ddf6141e8d8fe66217f2097bbdbe5ba8da435"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.i686-linux-gnu-cxx11.tar.gz"
 [[HiGHS]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "83baa7ceb4856fc87d3fcb7273625ab843901221"
+git-tree-sha1 = "d3e87e505beb1bae546cefa3f8af4016be63d972"
 libc = "musl"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "5504221a0730bfb2435599c86080ba6321df52afad492251f94122bd455d4d2f"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "27363261a794fcb9085e061cf846d3023fead60d002914dc0294a1c83b8f0adf"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.i686-linux-musl-cxx11.tar.gz"
 [[HiGHS]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2b7fd1c3dcf2df1e117677faac6887e33d389802"
+git-tree-sha1 = "91122bbab967056661a9427c311f155fb8624c1e"
 os = "windows"
 
     [[HiGHS.download]]
-    sha256 = "f87e91ed1422211a429300ad5acccecfa78408f00db3f1adf90284859386fce1"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "19448d0057ddbc2df9e2fd5a5a3e9bdcc218316f7f3218644aec52f30f470992"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.i686-w64-mingw32-cxx11.tar.gz"
 [[HiGHS]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8a87b2e8472b78576d375ee127bca7251e5bc627"
+git-tree-sha1 = "0f07d9bc75ab9b57add7113a49711dbe540ba9eb"
 libc = "glibc"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "0d50d36a8009f5d649c928402e7281a5f3fb793b6507b5e382b96f9b882d0cb6"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "b79d206a4b2396048947ea45b62ba11a025f7b569e31077c7699842535efd9cc"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.riscv64-linux-gnu-cxx11.tar.gz"
 [[HiGHS]]
 arch = "x86_64"
-git-tree-sha1 = "e1cc0901185051b27179f4f24d6b78ba7411573e"
+git-tree-sha1 = "cea23632ecdc618ab1dd8767933bb1470fb0d56f"
 os = "macos"
 
     [[HiGHS.download]]
-    sha256 = "a83660c531bbb684ce6d72af1700f16372e8d40e7bc7f7d55edd4592b136b234"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "9cccdb555c63a807d4d53ce95a004ddf4dada2e454dde22a9add0217da2df2b5"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.x86_64-apple-darwin.tar.gz"
 [[HiGHS]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e7b1b3129b040988ea541269059fbd0e7a7cc2ca"
+git-tree-sha1 = "734335b2692930599ef7bd15283de67fdbb141b6"
 libc = "glibc"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "16a80d17da67c885718898d07b44157877aa738d10c09a59c89228c12fe65beb"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "8c8fcf225e3e9a894d9bc01b33413479879a6a6892015e546d7e4158b7fe0f61"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.x86_64-linux-gnu-cxx11.tar.gz"
 [[HiGHS]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b764502336f559585ab2ec253afdeca9a4dd3240"
+git-tree-sha1 = "dbd9e7c6a4a7ca9334bdc3249c6067a39679522b"
 libc = "musl"
 os = "linux"
 
     [[HiGHS.download]]
-    sha256 = "6f7f82ff0b1a5208c85e8095084a2d386f79ec612263be257096673f2885fe56"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "bb3211c0063cdf5cd1c06e17582a5f6ec15e4c2b2863d6d6b25cb539dda0f41f"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.x86_64-linux-musl-cxx11.tar.gz"
 [[HiGHS]]
 arch = "x86_64"
-git-tree-sha1 = "a06b98ea66b05cfbfeaecef990f6124dc7e70c02"
+git-tree-sha1 = "8aaaedee534e95060d1cc37a394cf9933341e799"
 os = "freebsd"
 
     [[HiGHS.download]]
-    sha256 = "4ae5c015ec0141a7677479e8d7bfe50f3d7045de096809cb43f297adfcfead2a"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "90f3c69f24e49e5135cbe465327f02d2705bd671c02ecb1a83874c77f98447a4"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.x86_64-unknown-freebsd.tar.gz"
 [[HiGHS]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e6ad3b0bc07e5bc70e481724dcc8786e8d8cea80"
+git-tree-sha1 = "c3b623aef2ec66ab1b40c83b03cd713b4feb8cbb"
 os = "windows"
 
     [[HiGHS.download]]
-    sha256 = "ce641ac599029d3aaa76adee84229f8f7805b7785a883a1eb892105f5c6ce586"
-    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.0+0/HiGHS.v1.16.0.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "3a76156713380c679c8108a35e6ed3ae063f70a608d3a226768ff80ce8d47a55"
+    url = "https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.x86_64-w64-mingw32-cxx11.tar.gz"
